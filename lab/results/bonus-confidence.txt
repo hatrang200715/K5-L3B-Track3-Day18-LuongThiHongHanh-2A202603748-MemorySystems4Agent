@@ -1,0 +1,14 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.15.0, pytest-8.4.2, pluggy-1.7.0 -- /Users/tt/Downloads/3.PROJECTS/GITHUB/26AI/K5-L3B-Track3-Day18-LuongThiHongHanh-2A202603748-MemorySystems4Agent/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/tt/Downloads/3.PROJECTS/GITHUB/26AI/K5-L3B-Track3-Day18-LuongThiHongHanh-2A202603748-MemorySystems4Agent
+configfile: lab/config/pytest.ini
+plugins: anyio-4.16.0, langsmith-0.16.6
+collecting ... collected 10 items / 6 deselected / 4 selected
+
+lab/tests/student/test_bonus.py::test_confidence_scores_hedged_vs_direct_statements PASSED [ 25%]
+lab/tests/student/test_bonus.py::test_confidence_threshold_gates_profile_writes PASSED [ 50%]
+lab/tests/student/test_bonus.py::test_lower_threshold_admits_weak_facts PASSED [ 75%]
+lab/tests/student/test_bonus.py::test_explicit_correction_stays_above_threshold PASSED [100%]
+
+======================= 4 passed, 6 deselected in 0.03s ========================

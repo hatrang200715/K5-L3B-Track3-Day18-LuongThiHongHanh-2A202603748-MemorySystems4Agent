@@ -1,0 +1,12 @@
+## Standard benchmark — 10 conversation, 101 lượt, 14 câu recall
+| Agent | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+|---|---|---|---|---|---|---|
+| Baseline | 3310 | 14416 | 0.0 | 2.0 | 0 | 0 |
+| Advanced | 5982 | 32448 | 1.0 | 4.929 | 417 | 3 |
+
+## Long-context stress benchmark — 1 conversation, 16 lượt, 3 câu recall
+| Agent | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+|---|---|---|---|---|---|---|
+| Baseline | 4768 | 37707 | 0.0 | 2.0 | 0 | 0 |
+| Advanced | 2965 | 8610 | 1.0 | 4.667 | 325 | 12 |
+

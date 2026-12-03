@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.15.0, pytest-8.4.2, pluggy-1.7.0 -- /Users/tt/Downloads/3.PROJECTS/GITHUB/26AI/K5-L3B-Track3-Day18-LuongThiHongHanh-2A202603748-MemorySystems4Agent/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/tt/Downloads/3.PROJECTS/GITHUB/26AI/K5-L3B-Track3-Day18-LuongThiHongHanh-2A202603748-MemorySystems4Agent
+configfile: lab/config/pytest.ini
+plugins: anyio-4.16.0, langsmith-0.16.6
+collecting ... collected 10 items / 7 deselected / 3 selected
+
+lab/tests/student/test_bonus.py::test_live_mode_stays_dormant_offline PASSED [ 33%]
+lab/tests/student/test_bonus.py::test_live_mode_baseline_routes_to_chat_model PASSED [ 66%]
+lab/tests/student/test_bonus.py::test_live_mode_advanced_keeps_memory_layers PASSED [100%]
+
+======================= 3 passed, 7 deselected in 0.07s ========================

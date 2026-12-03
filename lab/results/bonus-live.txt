@@ -1,0 +1,59 @@
+Provider: openai | model: gpt-4o-mini | live_mode: True
+
+=== Baseline — chế độ OFFLINE ===
+[learn] Mình tên là Hồng Hạnh, đang sống ở Đà Nẵng và làm data analyst.
+  -> [offline] Đã ghi nhận tin nhắn của bạn trong hội thoại này.
+[learn] Đồ uống yêu thích của mình là cà phê muối.
+  -> [offline] Đã ghi nhận tin nhắn của bạn trong hội thoại này.
+[recall] Mình tên gì, sống ở đâu và làm nghề gì?
+  -> [offline] Mình chưa có thông tin nào về điều đó trong hội thoại này.
+[recall] Mình thích uống gì?
+  -> [offline] Mình chưa có thông tin nào về điều đó trong hội thoại này.
+  token_usage(các thread) = 93
+  prompt_token_usage      = 93
+  memory_file_size        = 0
+  compaction_count        = 0
+
+=== Advanced — chế độ OFFLINE ===
+[learn] Mình tên là Hồng Hạnh, đang sống ở Đà Nẵng và làm data analyst.
+  -> [offline] Tên: Hồng Hạnh; Nơi ở hiện tại: Đà Nẵng
+[learn] Đồ uống yêu thích của mình là cà phê muối.
+  -> [offline] Đồ uống yêu thích: cà phê muối
+[recall] Mình tên gì, sống ở đâu và làm nghề gì?
+  -> [offline] Tên: Hồng Hạnh; Nơi ở hiện tại: Đà Nẵng; Nghề nghiệp hiện tại: data analyst
+[recall] Mình thích uống gì?
+  -> [offline] Đồ uống yêu thích: cà phê muối
+  token_usage(các thread) = 86
+  prompt_token_usage      = 212
+  memory_file_size        = 159
+  compaction_count        = 0
+
+=== Baseline — chế độ LIVE ===
+[learn] Mình tên là Hồng Hạnh, đang sống ở Đà Nẵng và làm data analyst.
+  -> [live] Chào Hồng Hạnh! Rất vui được biết bạn. Bạn có thích công việc của mình không? | provider usage: input=50 output=23
+[learn] Đồ uống yêu thích của mình là cà phê muối.
+  -> [live] Cà phê muối nghe có vẻ thú vị! Bạn thường uống ở đâu? | provider usage: input=95 output=18
+[recall] Mình tên gì, sống ở đâu và làm nghề gì?
+  -> [live] Xin lỗi, nhưng mình không biết thông tin cá nhân của bạn. Bạn có thể chia sẻ thêm không? | provider usage: input=41 output=22
+[recall] Mình thích uống gì?
+  -> [live] Mình không biết bạn thích uống gì. Bạn có thể cho mình biết sở thích của bạn không? | provider usage: input=77 output=21
+  token_usage(các thread) = 116
+  prompt_token_usage      = 108
+  memory_file_size        = 0
+  compaction_count        = 0
+
+=== Advanced — chế độ LIVE ===
+[learn] Mình tên là Hồng Hạnh, đang sống ở Đà Nẵng và làm data analyst.
+  -> [live] Chào Hồng Hạnh! Rất vui được biết bạn. Bạn có điều gì muốn chia sẻ hoặc hỏi không? | provider usage: input=112 output=25
+[learn] Đồ uống yêu thích của mình là cà phê muối.
+  -> [live] Cà phê muối nghe có vẻ thú vị! Bạn thường uống cà phê muối ở đâu tại Đà Nẵng? | provider usage: input=172 output=29
+[recall] Mình tên gì, sống ở đâu và làm nghề gì?
+  -> [live] Bạn tên là Hồng Hạnh, sống ở Đà Nẵng và làm nghề data analyst. | provider usage: input=116 output=21
+[recall] Mình thích uống gì?
+  -> [live] Bạn thích uống cà phê muối. | provider usage: input=151 output=9
+  token_usage(các thread) = 103
+  prompt_token_usage      = 219
+  memory_file_size        = 159
+  compaction_count        = 0
+
+(Ghi chú: offline là heuristic xác định; live gọi LLM thật qua provider config trong .env.
