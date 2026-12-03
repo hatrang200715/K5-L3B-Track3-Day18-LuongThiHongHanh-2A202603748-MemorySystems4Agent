@@ -4,7 +4,7 @@
 
 - Họ và tên: Lương Thị Hồng Hạnh
 - MSSV: 2A202603748
-- Link repo và commit code đã chạy: `[điền link repo sau khi push, kèm commit làm mốc nộp bài]`
+- Link repo và commit code đã chạy: https://github.com/hatrang200715/K5-L3B-Track3-Day18-LuongThiHongHanh-2A202603748-MemorySystems4Agent — commit làm mốc nộp bài: `42f01bb` (nhánh `main`)
 - Python, hệ điều hành, lệnh cài đặt và chạy: Python 3.15.0, macOS. Tạo môi trường và chạy lại toàn bộ:
 
 ```bash
